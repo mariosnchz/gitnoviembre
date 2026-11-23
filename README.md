@@ -1,5 +1,5 @@
 # Mi primer repositorio
-## mi primeros pasos git
+## Mis primeros pasos git
 git config --list esto me decia quien estaba logado
 git init
 nano prueba.txt
