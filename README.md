@@ -2,37 +2,50 @@
 ## Mis primeros pasos git
 
 
-**Mario Sánchez Marín**
+# Práctica de Git y GitHub
 
+**Mario Sánchez Marín**
 ## Qué es Git y qué es GitHub
 
-Git es un sistema de control de versiones que se instala en tu propio ordenador para llevar un registro detallado de todos los cambios que haces en los archivos de un proyecto. Funciona como una especie de máquina del tiempo: te permite guardar distintas versiones de tu trabajo y volver atrás si cometes algún error o quieres probar algo nuevo sin romper lo que ya funciona.
+Git es el programa que instalas en tu ordenador para llevar el control de las versiones de un proyecto. Sirve para ir guardando distintos puntos de tus archivos mientras trabajas; así, si más adelante te equivocas o borras algo sin querer, puedes volver atrás y recuperar cómo estaba antes sin perder todo lo que llevabas hecho.
 
-Por otro lado, GitHub es una plataforma web en la nube donde puedes subir los proyectos que gestionas con Git. Sirve tanto para tener una copia de seguridad en internet como para compartir tu código con otras personas y colaborar en equipo desde cualquier lugar.
+Por otro lado, GitHub es una web donde subes esos proyectos que tienes guardados con Git. Te vale tanto para tener una copia de seguridad en la nube como para enseñar lo que haces o trabajar en grupo con otras personas en el mismo código.
 
-La diferencia principal es que **Git es la herramienta local** que rastrea el historial en tu equipo, mientras que **GitHub es el servicio online** que aloja esos proyectos. Aunque suelen ir de la mano, *Git funciona de manera totalmente independiente sin necesidad de tener conexión a internet*.
+La diferencia principal es que Git funciona en local dentro de tu propio PC (de hecho, puedes usarlo perfectamente *sin tener internet*), mientras que GitHub es la plataforma online donde alojas esos repositorios para tenerlos disponibles desde cualquier sitio.
 
 ## Glosario
 
 | Término | Explicación con mis palabras |
 | :--- | :--- |
-| **Repositorio (`repo`)** | Es la carpeta principal de un proyecto donde se guardan tanto los archivos como todo el historial de cambios realizados. |
-| **Commit** | Es como sacar una foto del estado actual de tus archivos en un momento concreto para dejarlo guardado en el historial. |
-| **Staging Area (Zona de preparación)** | Es el paso intermedio donde seleccionas y preparas los archivos modificados antes de guardarlos definitivamente en un commit. |
-| **Rama (`branch`)** | Es una línea de trabajo independiente que te permite desarrollar nuevas funciones sin afectar a la versión principal del proyecto. |
-| **Main** | Es el nombre que recibe por defecto la rama principal y estable de un repositorio. |
-| **Push** | Es la acción de enviar los commits que has guardado en tu ordenador hacia el repositorio remoto en GitHub. |
-| **Pull** | Es el proceso contrario al push: descargar los cambios nuevos que hay en GitHub para actualizar tu copia local. |
-| **Clonar (`clone`)** | Es descargar por primera vez una copia completa de un repositorio que está en internet a tu ordenador. |
+| **Repositorio (`repo`)** | La carpeta donde está metido todo el proyecto junto con el registro de todos los cambios que se han ido haciendo. |
+| **Commit** | Un punto de guardado que haces en un momento concreto para dejar fijado cómo están los archivos, con una nota corta de lo que has tocado. |
+| **Historial** | La lista de todos los commits que se han ido guardando, ordenados desde el último que hiciste hasta el primero. |
+| **Clone** | Bajarte a tu ordenador por primera vez una copia completa de un repositorio que está subido en GitHub. |
+| **Push** | Subir a GitHub los commits nuevos que tienes guardados en tu PC para que se actualice la copia de internet. |
+| **Pull** | Traerte a tu ordenador los cambios nuevos que haya en GitHub y que tú todavía no tienes en tu carpeta. |
+| **origin** | El nombre corto que usa Git por defecto para referirse a tu repositorio remoto de GitHub. |
+| **Stage (preparar)** | El paso intermedio donde eliges qué archivos modificados quieres meter en el siguiente commit antes de guardarlo. |
+| **Rama (`branch`)** | Una línea de trabajo aparte para hacer pruebas o añadir cosas nuevas sin tocar la versión principal (`main`). |
+| **Merge** | Juntar los cambios que has hecho en una rama dentro de otra para unir el trabajo. |
+| **Pull request (PR)** | Una petición en GitHub para que se revisen tus cambios antes de juntarlos con otra rama. |
+| **Conflicto** | El fallo que salta cuando dos cambios distintos tocan justo la misma línea de un archivo y Git te pide que elijas cuál vale. |
+| **Fork** | Hacerte una copia propia en tu cuenta de GitHub de un repositorio de otra persona para poder modificarlo sin cambiar el original. |
+| **Issue** | Una especie de nota o tarea pendiente dentro del repositorio en GitHub para apuntar errores o mejoras que hay que hacer. |
+| **Release** | Una versión ya terminada y etiquetada del proyecto (por ejemplo, `v1.0`) lista para publicar. |
+| **README.md** | El archivo principal que se ve nada más entrar en un repositorio y donde se explica qué es el proyecto. |
+| **.gitignore** | Un archivo donde apuntas los ficheros o carpetas que quieres que Git ignore para no subirlos nunca a GitHub. |
+| **LICENSE** | El archivo que indica qué permisos tiene la gente para usar, copiar o modificar tu código. |
+| **Markdown** | Una forma rápida de dar formato a un texto normal (negritas, títulos, listas, tablas) usando símbolos como `#` o `*`. |
+| **GitHub Pages** | Un servicio gratuito de GitHub con el que puedes publicar un repositorio como si fuera una página web. |
 
 ## El ciclo de trabajo
 
-1. **Modificar:** Creas, editas o borras archivos dentro de la carpeta de tu proyecto en el ordenador.
-2. **Preparar (`add`):** Seleccionas los cambios que quieres incluir en la siguiente versión pasándolos a la zona de preparación.
-3. **Confirmar (`commit`):** Guardas esos cambios preparados en el historial local escribiendo un mensaje claro que explique qué has hecho.
-4. **Subir (`push`):** Envías tus nuevos commits al repositorio remoto en GitHub para que queden respaldados y visibles en la nube.
+1. **Cambiar archivos:** Creas, editas o borras archivos dentro de la carpeta de tu proyecto en el ordenador.
+2. **Preparar (`add`):** Seleccionas qué cambios de los que has hecho quieres incluir en el próximo guardado.
+3. **Confirmar (`commit`):** Guardas esos cambios en el historial de Git escribiendo un mensaje que resuma qué has modificado.
+4. **Subir (`push`):** Envías tus commits locales a GitHub para que se guarden también en la nube.
 
-> Un buen mensaje de commit hoy te ahorrará horas de dolores de cabeza cuando tengas que revisar el proyecto dentro de unos meses.
+> Es mejor hacer commits cortos y explicar bien qué has cambiado en cada uno, porque si luego algo falla te ahorra muchísimo tiempo buscando el error.
 
 ## Comandos que he usado
 
