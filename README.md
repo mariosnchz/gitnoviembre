@@ -68,3 +68,20 @@ gh repo create gitnoviembre --private --source=. --remote=origin --push
 ## Mi repositorio
 ![Mi repositorio](img/captura-repo.png)
 
+## Qué me ha costado más
+
+## Lista de comprobación
+Mirar qué usuario tenía logueado en Git.
+
+- [x] Iniciar el repositorio local y hacer el commit inicial.
+
+- [x] Crear el repositorio en GitHub desde la terminal y subirlo.
+
+- [x] Hacer la captura y meterla en img/captura-repo.png.
+
+- [ ] Completar el README.md.
+
+- [ ] Mirar en Preview que se vea bien.
+
+## Enlaces
+
