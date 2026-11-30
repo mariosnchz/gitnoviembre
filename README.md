@@ -58,3 +58,5 @@ git commit -m "Añadido comit inicial"
 git push
 gh
 gh repo create gitnoviembre --private --source=. --remote=origin --push
+
+img/captura-repo.png
