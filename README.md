@@ -48,23 +48,23 @@ git push
 gh
 gh repo create gitnoviembre --private --source=. --remote=origin --push
 ```
--git config --list: Lo usé para ver la configuración de Git y comprobar qué usuario estaba logueado en el equipo.
+- git config --list: Lo usé para ver la configuración de Git y comprobar qué usuario estaba logueado en el equipo.
 
--git init: Sirve para crear un repositorio local de Git desde cero en la carpeta donde estás.
+- git init: Sirve para crear un repositorio local de Git desde cero en la carpeta donde estás.
 
--nano prueba.txt: Abre el editor de texto en la misma terminal para crear y editar el archivo prueba.txt.
+- nano prueba.txt: Abre el editor de texto en la misma terminal para crear y editar el archivo prueba.txt.
 
--git add .: Pasa todos los archivos nuevos o modificados de la carpeta a la zona de preparación para el siguiente commit.
+- git add .: Pasa todos los archivos nuevos o modificados de la carpeta a la zona de preparación para el siguiente commit.
 
--git commit: Guarda los cambios en el historial. Si lo pones sin nada más, te abre el editor por defecto para escribir el mensaje (que a veces da error o lía un poco si no lo tienes configurado).
+- git commit: Guarda los cambios en el historial. Si lo pones sin nada más, te abre el editor por defecto para escribir el mensaje (que a veces da error o lía un poco si no lo tienes configurado).
 
--git commit -m "Añadido comit inicial": Hace el commit directamente poniendo el mensaje entre comillas para evitar que se abra ningún editor.
+- git commit -m "Añadido comit inicial": Hace el commit directamente poniendo el mensaje entre comillas para evitar que se abra ningún editor.
 
--git push: Sube los commits que has hecho en tu PC al repositorio remoto en GitHub.
+- git push: Sube los commits que has hecho en tu PC al repositorio remoto en GitHub.
 
--gh: Ejecuta la herramienta de comandos de GitHub para poder gestionar cosas de tu cuenta desde la terminal.
+- gh: Ejecuta la herramienta de comandos de GitHub para poder gestionar cosas de tu cuenta desde la terminal.
 
--gh repo create gitnoviembre --private --source=. --remote=origin --push: Crea directamente en mi cuenta de GitHub un repositorio privado llamado gitnoviembre, lo enlaza con mi carpeta local y sube los cambios de una vez.
+- gh repo create gitnoviembre --private --source=. --remote=origin --push: Crea directamente en mi cuenta de GitHub un repositorio privado llamado gitnoviembre, lo enlaza con mi carpeta local y sube los cambios de una vez.
 ## Mi repositorio
 ![Mi repositorio](img/captura-repo.png)
 
