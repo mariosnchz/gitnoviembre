@@ -34,7 +34,7 @@ La diferencia principal es que Git funciona en local dentro de tu propio PC (de 
 3. **Confirmar (`commit`):** Guardas esos cambios en el historial de Git escribiendo un mensaje que resuma qué has modificado.
 4. **Subir (`push`):** Envías tus commits locales a GitHub para que se guarden también en la nube.
 
-> Es mejor hacer commits cortos y explicar bien qué has cambiado en cada uno, porque si luego algo falla te ahorra muchísimo tiempo buscando el error.
+> Es mejor hacer commits, porque si luego algo falla te ahorra muchísimo tiempo buscando el error.
 
 ## Comandos que he usado
 
