@@ -69,7 +69,7 @@ gh repo create gitnoviembre --private --source=. --remote=origin --push
 ![Mi repositorio](img/captura-repo.png)
 
 ## Qué me ha costado más
-
+Al principio me costó un poco pillar por qué había que hacer add y commit por separado en vez de guardar el archivo y ya está.
 ## Lista de comprobación
 Mirar qué usuario tenía logueado en Git.
 
