@@ -85,3 +85,6 @@ Mirar qué usuario tenía logueado en Git.
 
 ## Enlaces
 
+- [Mi perfil de GitHub](https://github.com/mariosnchz)
+- [Documentación oficial de Git](https://git-scm.com/doc)
+
