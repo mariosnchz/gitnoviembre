@@ -48,7 +48,7 @@ La diferencia principal es que Git funciona en local dentro de tu propio PC (de 
 > Es mejor hacer commits cortos y explicar bien qué has cambiado en cada uno, porque si luego algo falla te ahorra muchísimo tiempo buscando el error.
 
 ## Comandos que he usado
-img/captura-repo.png
+![Mi repositorio](img/captura-repo.png)
 ```bash
 git config --list
 git init
